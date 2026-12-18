@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Hello from feature-a
+=======
+Hello from feature-b
+>>>>>>> feature-b
